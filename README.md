@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Illinois
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Illinois, United States, which global-law reads at `united-states/illinois-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Illinois, United States, which global-law reads at `united-states/illinois/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Illinois in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 124,815 decisions from 1771-10-12 to the end of the source (Ill. App., Ill. App. 3d, Ill. App. 2d, N.E.3d).
